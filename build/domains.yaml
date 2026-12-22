@@ -1,0 +1,7 @@
+default: blinky
+build_dir: C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build
+domains:
+  - name: blinky
+    build_dir: C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/blinky
+flash_order:
+  - blinky

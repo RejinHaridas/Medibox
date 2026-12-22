@@ -1,0 +1,19 @@
+# ninja log v7
+54	138	8177430083912945	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-mkdir	86d2e67573dc0fc7
+54	138	8177430083912945	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-mkdir	86d2e67573dc0fc7
+139	281	8177430085319875	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-download	348d40f3332407c4
+139	281	8177430085319875	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-download	348d40f3332407c4
+281	376	8177430086321048	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-update	e2c1dc17f8b2ee14
+281	376	8177430086321048	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-update	e2c1dc17f8b2ee14
+406	524	8177430087766495	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-patch	62f41ce5e3b2a613
+406	524	8177430087766495	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-patch	62f41ce5e3b2a613
+524	671	8177430089245539	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-configure	2105d991be27550c
+524	671	8177430089245539	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-configure	2105d991be27550c
+672	10067	8177430089335460	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-build	248bb08d8e9dc691
+672	10067	8177430089335460	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-build	248bb08d8e9dc691
+10067	10156	8177430183289263	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-install	ffb250aba7d13d02
+10067	10156	8177430183289263	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-install	ffb250aba7d13d02
+10157	10291	8177430185450198	_sysbuild/sysbuild/images/CMakeFiles/blinky-complete	5fda27072935f515
+10157	10291	8177430185450198	_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-done	5fda27072935f515
+10157	10291	8177430185450198	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/CMakeFiles/blinky-complete	5fda27072935f515
+10157	10291	8177430185450198	C:/ncs/v3.4.1/zephyr/samples/basic/blinky/build/_sysbuild/sysbuild/images/blinky-prefix/src/blinky-stamp/blinky-done	5fda27072935f515
